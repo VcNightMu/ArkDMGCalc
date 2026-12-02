@@ -135894,5 +135894,71 @@
     "nm": null
    }
   }
+ },
+ "token_10073_morphs_ghost": {
+  "name": "卡尔顿",
+  "skills": [
+   "闹钟静悄悄",
+   "美梦无尽时"
+  ],
+  "entries": {
+   "s0": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 150,
+    "int": 1,
+    "sDps": 0,
+    "sTot": 0,
+    "cDps": null,
+    "nDps": 75,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": null,
+    "nm": null
+   },
+   "s1": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 150,
+    "int": 1,
+    "sDps": 75,
+    "sTot": 2775,
+    "cDps": null,
+    "nDps": 75,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 75,
+      "st": 2775,
+      "cd": null
+     }
+    },
+    "nm": null
+   },
+   "s2": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 315,
+    "int": 1,
+    "sDps": 157.5,
+    "sTot": 5197.5,
+    "cDps": null,
+    "nDps": 75,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 157.5,
+      "st": 5197.5,
+      "cd": null
+     }
+    },
+    "nm": null
+   }
+  }
  }
 }

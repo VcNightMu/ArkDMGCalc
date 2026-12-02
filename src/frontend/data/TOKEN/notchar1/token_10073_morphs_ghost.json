@@ -1,0 +1,360 @@
+{
+  "id": "token_10073_morphs_ghost",
+  "name": "卡尔顿",
+  "rarity": "TIER_6",
+  "profession": "TOKEN",
+  "subProfessionId": "notchar1",
+  "damageType": "arts",
+  "ownerOperatorId": "char_4152_morphs",
+  "phases": [
+    {
+      "eliteLevel": 0,
+      "maxLevel": 50,
+      "atk": [
+        63,
+        89
+      ],
+      "def": [
+        92,
+        130
+      ],
+      "maxHp": [
+        894,
+        1118
+      ],
+      "magicResistance": 0,
+      "baseAttackTime": 1,
+      "attackSpeed": 100
+    },
+    {
+      "eliteLevel": 1,
+      "maxLevel": 80,
+      "atk": [
+        92,
+        119
+      ],
+      "def": [
+        135,
+        174
+      ],
+      "maxHp": [
+        1177,
+        1419
+      ],
+      "magicResistance": 0,
+      "baseAttackTime": 1,
+      "attackSpeed": 100
+    },
+    {
+      "eliteLevel": 2,
+      "maxLevel": 90,
+      "atk": [
+        123,
+        150
+      ],
+      "def": [
+        180,
+        220
+      ],
+      "maxHp": [
+        1494,
+        1800
+      ],
+      "magicResistance": 0,
+      "baseAttackTime": 1,
+      "attackSpeed": 100
+    }
+  ],
+  "trustBonus": {
+    "atk": 0,
+    "def": 0,
+    "maxHp": 0
+  },
+  "skills": [
+    {
+      "skillId": "skchr_morphs_2",
+      "name": "闹钟静悄悄",
+      "levels": [
+        {
+          "sleep_prob": 0.2,
+          "sleep": 2.5,
+          "wake_atk_scale": 3,
+          "max_target": 4,
+          "level": 0,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 30,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "sleep_prob": 0.2,
+          "sleep": 2.5,
+          "wake_atk_scale": 3,
+          "max_target": 4,
+          "level": 1,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 31,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "sleep_prob": 0.2,
+          "sleep": 2.5,
+          "wake_atk_scale": 3,
+          "max_target": 4,
+          "level": 2,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 32,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "sleep_prob": 0.2,
+          "sleep": 3,
+          "wake_atk_scale": 3,
+          "max_target": 4,
+          "level": 3,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 33,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "sleep_prob": 0.2,
+          "sleep": 3,
+          "wake_atk_scale": 3,
+          "max_target": 4,
+          "level": 4,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 34,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "sleep_prob": 0.2,
+          "sleep": 3,
+          "wake_atk_scale": 3,
+          "max_target": 4,
+          "level": 5,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 35,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "sleep_prob": 0.2,
+          "sleep": 3.5,
+          "wake_atk_scale": 3,
+          "max_target": 4,
+          "level": 6,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 36,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "sleep_prob": 0.2,
+          "sleep": 3.5,
+          "wake_atk_scale": 3,
+          "max_target": 4,
+          "level": 7,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 37,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "sleep_prob": 0.2,
+          "sleep": 3.5,
+          "wake_atk_scale": 3,
+          "max_target": 4,
+          "level": 8,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 38,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "sleep_prob": 0.2,
+          "sleep": 4,
+          "wake_atk_scale": 3,
+          "max_target": 4,
+          "level": 9,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 40,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        }
+      ]
+    },
+    {
+      "skillId": "skchr_morphs_3",
+      "name": "美梦无尽时",
+      "levels": [
+        {
+          "atk_scale": 1.8,
+          "splash_atk_scale": 1.05,
+          "max_target": 2,
+          "level": 0,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 30,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk_scale": 1.8,
+          "splash_atk_scale": 1.05,
+          "max_target": 2,
+          "level": 1,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 30,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk_scale": 1.8,
+          "splash_atk_scale": 1.05,
+          "max_target": 2,
+          "level": 2,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 30,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk_scale": 1.9,
+          "splash_atk_scale": 1.05,
+          "max_target": 2,
+          "level": 3,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 31,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk_scale": 1.9,
+          "splash_atk_scale": 1.05,
+          "max_target": 2,
+          "level": 4,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 31,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk_scale": 1.9,
+          "splash_atk_scale": 1.05,
+          "max_target": 2,
+          "level": 5,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 31,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk_scale": 2,
+          "splash_atk_scale": 1.05,
+          "max_target": 2,
+          "level": 6,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 32,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk_scale": 2.1,
+          "splash_atk_scale": 1.05,
+          "max_target": 2,
+          "level": 7,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 33,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk_scale": 2.2,
+          "splash_atk_scale": 1.05,
+          "max_target": 2,
+          "level": 8,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 34,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk_scale": 2.3,
+          "splash_atk_scale": 1.05,
+          "max_target": 2,
+          "level": 9,
+          "spCost": 0,
+          "initialSp": 0,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 35,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        }
+      ]
+    }
+  ],
+  "talents": [],
+  "trait": null,
+  "potentialRanks": []
+}

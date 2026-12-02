@@ -4624,5 +4624,14 @@
     "subProfessionId": "mechanizedrifleman",
     "ownerOperatorId": null,
     "ownerName": null
+  },
+  {
+    "id": "token_10073_morphs_ghost",
+    "name": "卡尔顿",
+    "rarity": "TIER_6",
+    "profession": "TOKEN",
+    "subProfessionId": "notchar1",
+    "ownerOperatorId": "char_4152_morphs",
+    "ownerName": "莫菲丝"
   }
 ]
