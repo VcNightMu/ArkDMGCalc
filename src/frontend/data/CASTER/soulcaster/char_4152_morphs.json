@@ -1,0 +1,872 @@
+{
+  "id": "char_4152_morphs",
+  "name": "莫菲丝",
+  "rarity": "TIER_6",
+  "profession": "CASTER",
+  "subProfessionId": "soulcaster",
+  "damageType": "arts",
+  "ownerOperatorId": null,
+  "phases": [
+    {
+      "eliteLevel": 0,
+      "maxLevel": 50,
+      "atk": [
+        330,
+        453
+      ],
+      "def": [
+        56,
+        84
+      ],
+      "maxHp": [
+        720,
+        1000
+      ],
+      "magicResistance": 10,
+      "baseAttackTime": 1.6,
+      "attackSpeed": 100
+    },
+    {
+      "eliteLevel": 1,
+      "maxLevel": 80,
+      "atk": [
+        453,
+        567
+      ],
+      "def": [
+        84,
+        114
+      ],
+      "maxHp": [
+        1000,
+        1299
+      ],
+      "magicResistance": 15,
+      "baseAttackTime": 1.6,
+      "attackSpeed": 100
+    },
+    {
+      "eliteLevel": 2,
+      "maxLevel": 90,
+      "atk": [
+        567,
+        675
+      ],
+      "def": [
+        114,
+        138
+      ],
+      "maxHp": [
+        1299,
+        1732
+      ],
+      "magicResistance": 20,
+      "baseAttackTime": 1.6,
+      "attackSpeed": 100
+    }
+  ],
+  "trustBonus": {
+    "atk": 60,
+    "def": 0,
+    "maxHp": 0
+  },
+  "skills": [
+    {
+      "skillId": "skchr_morphs_1",
+      "name": "群星高高挂",
+      "levels": [
+        {
+          "base_atk_scale": 3,
+          "extra_atk_scale": 0.15,
+          "max_stack_cnt": 5,
+          "level": 0,
+          "spCost": 13,
+          "initialSp": 2,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": -1,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "base_atk_scale": 3.3,
+          "extra_atk_scale": 0.15,
+          "max_stack_cnt": 5,
+          "level": 1,
+          "spCost": 13,
+          "initialSp": 2,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": -1,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "base_atk_scale": 3.7,
+          "extra_atk_scale": 0.15,
+          "max_stack_cnt": 5,
+          "level": 2,
+          "spCost": 13,
+          "initialSp": 2,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": -1,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "base_atk_scale": 4,
+          "extra_atk_scale": 0.15,
+          "max_stack_cnt": 5,
+          "level": 3,
+          "spCost": 12,
+          "initialSp": 3,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": -1,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "base_atk_scale": 4.3,
+          "extra_atk_scale": 0.15,
+          "max_stack_cnt": 5,
+          "level": 4,
+          "spCost": 12,
+          "initialSp": 3,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": -1,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "base_atk_scale": 4.7,
+          "extra_atk_scale": 0.15,
+          "max_stack_cnt": 5,
+          "level": 5,
+          "spCost": 12,
+          "initialSp": 3,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": -1,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "base_atk_scale": 5,
+          "extra_atk_scale": 0.15,
+          "max_stack_cnt": 5,
+          "level": 6,
+          "spCost": 11,
+          "initialSp": 4,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": -1,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "base_atk_scale": 5.3,
+          "extra_atk_scale": 0.15,
+          "max_stack_cnt": 5,
+          "level": 7,
+          "spCost": 11,
+          "initialSp": 4,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": -1,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "base_atk_scale": 5.7,
+          "extra_atk_scale": 0.15,
+          "max_stack_cnt": 5,
+          "level": 8,
+          "spCost": 11,
+          "initialSp": 4,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": -1,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "base_atk_scale": 6,
+          "extra_atk_scale": 0.15,
+          "max_stack_cnt": 5,
+          "level": 9,
+          "spCost": 10,
+          "initialSp": 5,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": -1,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        }
+      ]
+    },
+    {
+      "skillId": "skchr_morphs_2",
+      "name": "闹钟静悄悄",
+      "levels": [
+        {
+          "atk": 1.3,
+          "attack_speed": 48,
+          "attack@sleep_prob": 0.2,
+          "attack@sleep": 2.5,
+          "attack@wake_atk_scale": 3,
+          "attack@max_target": 4,
+          "talent@skill_token_cnt_add": 3,
+          "level": 0,
+          "spCost": 35,
+          "initialSp": 18,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 30,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.38,
+          "attack_speed": 51,
+          "attack@sleep_prob": 0.2,
+          "attack@sleep": 2.5,
+          "attack@wake_atk_scale": 3,
+          "attack@max_target": 4,
+          "talent@skill_token_cnt_add": 3,
+          "level": 1,
+          "spCost": 35,
+          "initialSp": 18,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 31,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.46,
+          "attack_speed": 54,
+          "attack@sleep_prob": 0.2,
+          "attack@sleep": 2.5,
+          "attack@wake_atk_scale": 3,
+          "attack@max_target": 4,
+          "talent@skill_token_cnt_add": 3,
+          "level": 2,
+          "spCost": 35,
+          "initialSp": 18,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 32,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.53,
+          "attack_speed": 57,
+          "attack@sleep_prob": 0.2,
+          "attack@sleep": 3,
+          "attack@wake_atk_scale": 3,
+          "attack@max_target": 4,
+          "talent@skill_token_cnt_add": 3,
+          "level": 3,
+          "spCost": 34,
+          "initialSp": 18,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 33,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.61,
+          "attack_speed": 60,
+          "attack@sleep_prob": 0.2,
+          "attack@sleep": 3,
+          "attack@wake_atk_scale": 3,
+          "attack@max_target": 4,
+          "talent@skill_token_cnt_add": 3,
+          "level": 4,
+          "spCost": 34,
+          "initialSp": 18,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 34,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.69,
+          "attack_speed": 63,
+          "attack@sleep_prob": 0.2,
+          "attack@sleep": 3,
+          "attack@wake_atk_scale": 3,
+          "attack@max_target": 4,
+          "talent@skill_token_cnt_add": 3,
+          "level": 5,
+          "spCost": 34,
+          "initialSp": 18,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 35,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.77,
+          "attack_speed": 66,
+          "attack@sleep_prob": 0.2,
+          "attack@sleep": 3.5,
+          "attack@wake_atk_scale": 3,
+          "attack@max_target": 4,
+          "talent@skill_token_cnt_add": 3,
+          "level": 6,
+          "spCost": 33,
+          "initialSp": 18,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 36,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.84,
+          "attack_speed": 69,
+          "attack@sleep_prob": 0.2,
+          "attack@sleep": 3.5,
+          "attack@wake_atk_scale": 3,
+          "attack@max_target": 4,
+          "talent@skill_token_cnt_add": 3,
+          "level": 7,
+          "spCost": 32,
+          "initialSp": 18,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 37,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.92,
+          "attack_speed": 72,
+          "attack@sleep_prob": 0.2,
+          "attack@sleep": 3.5,
+          "attack@wake_atk_scale": 3,
+          "attack@max_target": 4,
+          "talent@skill_token_cnt_add": 3,
+          "level": 8,
+          "spCost": 31,
+          "initialSp": 18,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 38,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 2,
+          "attack_speed": 75,
+          "attack@sleep_prob": 0.2,
+          "attack@sleep": 4,
+          "attack@wake_atk_scale": 3,
+          "attack@max_target": 4,
+          "talent@skill_token_cnt_add": 3,
+          "level": 9,
+          "spCost": 30,
+          "initialSp": 18,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 40,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        }
+      ]
+    },
+    {
+      "skillId": "skchr_morphs_3",
+      "name": "美梦无尽时",
+      "levels": [
+        {
+          "atk": 1,
+          "attack@atk_scale": 1.8,
+          "attack@splash_atk_scale": 1.05,
+          "attack@max_target": 2,
+          "spawn_cnt_start": 4,
+          "talent@skill_token_cnt_add": 2,
+          "talent@skill_spawn_prob": 0.25,
+          "damage_morphs_resistance": 0.9,
+          "damage_ghost_scale": 0.9,
+          "level": 0,
+          "spCost": 37,
+          "initialSp": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 30,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.05,
+          "attack@atk_scale": 1.8,
+          "attack@splash_atk_scale": 1.05,
+          "attack@max_target": 2,
+          "spawn_cnt_start": 4,
+          "talent@skill_token_cnt_add": 2,
+          "talent@skill_spawn_prob": 0.25,
+          "damage_morphs_resistance": 0.9,
+          "damage_ghost_scale": 0.9,
+          "level": 1,
+          "spCost": 37,
+          "initialSp": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 30,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.1,
+          "attack@atk_scale": 1.8,
+          "attack@splash_atk_scale": 1.05,
+          "attack@max_target": 2,
+          "spawn_cnt_start": 4,
+          "talent@skill_token_cnt_add": 2,
+          "talent@skill_spawn_prob": 0.25,
+          "damage_morphs_resistance": 0.9,
+          "damage_ghost_scale": 0.9,
+          "level": 2,
+          "spCost": 37,
+          "initialSp": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 30,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.15,
+          "attack@atk_scale": 1.9,
+          "attack@splash_atk_scale": 1.05,
+          "attack@max_target": 2,
+          "spawn_cnt_start": 4,
+          "talent@skill_token_cnt_add": 2,
+          "talent@skill_spawn_prob": 0.25,
+          "damage_morphs_resistance": 0.9,
+          "damage_ghost_scale": 0.9,
+          "level": 3,
+          "spCost": 37,
+          "initialSp": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 31,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.2,
+          "attack@atk_scale": 1.9,
+          "attack@splash_atk_scale": 1.05,
+          "attack@max_target": 2,
+          "spawn_cnt_start": 4,
+          "talent@skill_token_cnt_add": 2,
+          "talent@skill_spawn_prob": 0.25,
+          "damage_morphs_resistance": 0.9,
+          "damage_ghost_scale": 0.9,
+          "level": 4,
+          "spCost": 37,
+          "initialSp": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 31,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.25,
+          "attack@atk_scale": 1.9,
+          "attack@splash_atk_scale": 1.05,
+          "attack@max_target": 2,
+          "spawn_cnt_start": 4,
+          "talent@skill_token_cnt_add": 2,
+          "talent@skill_spawn_prob": 0.25,
+          "damage_morphs_resistance": 0.9,
+          "damage_ghost_scale": 0.9,
+          "level": 5,
+          "spCost": 37,
+          "initialSp": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 31,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.3,
+          "attack@atk_scale": 2,
+          "attack@splash_atk_scale": 1.05,
+          "attack@max_target": 2,
+          "spawn_cnt_start": 4,
+          "talent@skill_token_cnt_add": 2,
+          "talent@skill_spawn_prob": 0.25,
+          "damage_morphs_resistance": 0.9,
+          "damage_ghost_scale": 0.9,
+          "level": 6,
+          "spCost": 37,
+          "initialSp": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 32,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.35,
+          "attack@atk_scale": 2.1,
+          "attack@splash_atk_scale": 1.05,
+          "attack@max_target": 2,
+          "spawn_cnt_start": 4,
+          "talent@skill_token_cnt_add": 2,
+          "talent@skill_spawn_prob": 0.25,
+          "damage_morphs_resistance": 0.9,
+          "damage_ghost_scale": 0.9,
+          "level": 7,
+          "spCost": 37,
+          "initialSp": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 33,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.4,
+          "attack@atk_scale": 2.2,
+          "attack@splash_atk_scale": 1.05,
+          "attack@max_target": 2,
+          "spawn_cnt_start": 4,
+          "talent@skill_token_cnt_add": 2,
+          "talent@skill_spawn_prob": 0.25,
+          "damage_morphs_resistance": 0.9,
+          "damage_ghost_scale": 0.9,
+          "level": 8,
+          "spCost": 37,
+          "initialSp": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 34,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        },
+        {
+          "atk": 1.6,
+          "attack@atk_scale": 2.3,
+          "attack@splash_atk_scale": 1.05,
+          "attack@max_target": 2,
+          "spawn_cnt_start": 4,
+          "talent@skill_token_cnt_add": 2,
+          "talent@skill_spawn_prob": 0.25,
+          "damage_morphs_resistance": 0.9,
+          "damage_ghost_scale": 0.9,
+          "level": 9,
+          "spCost": 37,
+          "initialSp": 30,
+          "spType": "INCREASE_WITH_TIME",
+          "skillDuration": 35,
+          "skillType": "MANUAL",
+          "isToggle": false,
+          "isPermanent": false
+        }
+      ]
+    }
+  ],
+  "talents": [
+    {
+      "candidates": [
+        {
+          "phase": 0,
+          "level": 1,
+          "potentialRank": 0,
+          "name": "卡尔顿一箩筐",
+          "description": "攻击范围内敌人被击倒时召唤一只卡尔顿，最多召唤2只；若无法再次召唤则使一只卡尔顿额外堆叠一只；卡尔顿被击倒后有40%概率重生（被莫菲丝击倒则必定重生）",
+          "blackboard": {
+            "max_token_cnt": 2,
+            "block_cnt": 1,
+            "spawn_prob": 0.4,
+            "spawn_prob_morphs": 1
+          },
+          "isHideTalent": false
+        },
+        {
+          "phase": 0,
+          "level": 1,
+          "potentialRank": 2,
+          "name": "卡尔顿一箩筐",
+          "description": "攻击范围内敌人被击倒时召唤一只卡尔顿，最多召唤2只；若无法再次召唤则使一只卡尔顿额外堆叠一只；卡尔顿被击倒后有48%<@ba.talpu>（+8%）</>概率重生（被莫菲丝击倒则必定重生）",
+          "blackboard": {
+            "max_token_cnt": 2,
+            "block_cnt": 1,
+            "spawn_prob": 0.48,
+            "spawn_prob_morphs": 1
+          },
+          "isHideTalent": false
+        },
+        {
+          "phase": 1,
+          "level": 1,
+          "potentialRank": 0,
+          "name": "卡尔顿一箩筐",
+          "description": "攻击范围内敌人被击倒时召唤一只卡尔顿，最多召唤3只；若无法再次召唤则使一只卡尔顿额外堆叠一只；卡尔顿被击倒后有50%概率重生（被莫菲丝击倒则必定重生）",
+          "blackboard": {
+            "max_token_cnt": 3,
+            "block_cnt": 1,
+            "spawn_prob": 0.5,
+            "spawn_prob_morphs": 1
+          },
+          "isHideTalent": false
+        },
+        {
+          "phase": 1,
+          "level": 1,
+          "potentialRank": 2,
+          "name": "卡尔顿一箩筐",
+          "description": "攻击范围内敌人被击倒时召唤一只卡尔顿，最多召唤3只；若无法再次召唤则使一只卡尔顿额外堆叠一只；卡尔顿被击倒后有58%<@ba.talpu>（+8%）</>概率重生（被莫菲丝击倒则必定重生）",
+          "blackboard": {
+            "max_token_cnt": 3,
+            "block_cnt": 1,
+            "spawn_prob": 0.58,
+            "spawn_prob_morphs": 1
+          },
+          "isHideTalent": false
+        },
+        {
+          "phase": 2,
+          "level": 1,
+          "potentialRank": 0,
+          "name": "卡尔顿一箩筐",
+          "description": "攻击范围内敌人被击倒时召唤一只卡尔顿，最多召唤4只；若无法再次召唤则使一只卡尔顿额外堆叠一只；卡尔顿被击倒后有60%概率重生（被莫菲丝击倒则必定重生）",
+          "blackboard": {
+            "max_token_cnt": 4,
+            "block_cnt": 1,
+            "spawn_prob": 0.6,
+            "spawn_prob_morphs": 1
+          },
+          "isHideTalent": false
+        },
+        {
+          "phase": 2,
+          "level": 1,
+          "potentialRank": 2,
+          "name": "卡尔顿一箩筐",
+          "description": "攻击范围内敌人被击倒时召唤一只卡尔顿，最多召唤4只；若无法再次召唤则使一只卡尔顿额外堆叠一只；卡尔顿被击倒后有68%<@ba.talpu>（+8%）</>概率重生（被莫菲丝击倒则必定重生）",
+          "blackboard": {
+            "max_token_cnt": 4,
+            "block_cnt": 1,
+            "spawn_prob": 0.68,
+            "spawn_prob_morphs": 1
+          },
+          "isHideTalent": false
+        }
+      ]
+    },
+    {
+      "candidates": [
+        {
+          "phase": 2,
+          "level": 1,
+          "potentialRank": 0,
+          "name": "碰碰撞圆舞曲",
+          "description": "卡尔顿被击倒时撞向周围的随机敌人，使其每0.1秒受到莫菲丝攻击力10%的法术伤害（持续0.5秒，不可叠加）；卡尔顿对敌人造成伤害时，使莫菲丝无视其0.8法术抗性（最多叠加15层）",
+          "blackboard": {
+            "damage_scale": 0.1,
+            "pen_per_stack": 0.8,
+            "morphs_t_2[penetrate].max_stack_cnt": 15,
+            "range_radius": 1.5,
+            "damage_duration": 0.5,
+            "interval": 0.1
+          },
+          "isHideTalent": false
+        },
+        {
+          "phase": 2,
+          "level": 1,
+          "potentialRank": 4,
+          "name": "碰碰撞圆舞曲",
+          "description": "卡尔顿被击倒时撞向周围的随机敌人，使其每0.1秒受到莫菲丝攻击力14%<@ba.talpu>（+4%）</>的法术伤害（持续0.5秒，不可叠加）；卡尔顿对敌人造成伤害时，使莫菲丝无视其1<@ba.talpu>（+0.2）</>法术抗性（最多叠加18<@ba.talpu>（+3）</>层）",
+          "blackboard": {
+            "damage_scale": 0.14,
+            "pen_per_stack": 1,
+            "morphs_t_2[penetrate].max_stack_cnt": 18,
+            "range_radius": 1.5,
+            "damage_duration": 0.5,
+            "interval": 0.1
+          },
+          "isHideTalent": false
+        }
+      ]
+    }
+  ],
+  "trait": null,
+  "potentialRanks": [
+    {
+      "description": "部署费用-1",
+      "type": "BUFF",
+      "modifiers": [
+        {
+          "attr": "COST",
+          "formula": "ADDITION",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "description": "第一天赋效果增强",
+      "type": "CUSTOM",
+      "modifiers": []
+    },
+    {
+      "description": "攻击力+27",
+      "type": "BUFF",
+      "modifiers": [
+        {
+          "attr": "ATK",
+          "formula": "ADDITION",
+          "value": 27
+        }
+      ]
+    },
+    {
+      "description": "第二天赋效果增强",
+      "type": "CUSTOM",
+      "modifiers": []
+    },
+    {
+      "description": "部署费用-1",
+      "type": "BUFF",
+      "modifiers": [
+        {
+          "attr": "COST",
+          "formula": "ADDITION",
+          "value": -1
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "uniequip_001_morphs",
+      "name": "莫菲丝证章",
+      "type": "INITIAL",
+      "typeName2": null,
+      "isSpecialEquip": false,
+      "unlockLevel": 0,
+      "order": 0,
+      "levels": []
+    },
+    {
+      "id": "uniequip_002_morphs",
+      "name": "低语时光",
+      "type": "ADVANCED",
+      "typeName2": "X",
+      "isSpecialEquip": false,
+      "unlockLevel": 60,
+      "order": 1,
+      "levels": [
+        {
+          "level": 1,
+          "attributeBlackboard": {
+            "max_hp": 100,
+            "atk": 40
+          },
+          "traitEnhance": [
+            {
+              "blackboard": {
+                "atk_scale": 1.15
+              }
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "attributeBlackboard": {
+            "max_hp": 140,
+            "atk": 50
+          },
+          "talentEnhance": [
+            {
+              "name": "碰碰撞圆舞曲",
+              "requiredPotentialRank": 0,
+              "blackboard": {
+                "damage_scale": 0.13,
+                "pen_per_stack": 0.9,
+                "damage_duration": 0.5,
+                "interval": 0.1,
+                "range_radius": 1.5,
+                "morphs_t_2[penetrate].max_stack_cnt": 15
+              }
+            },
+            {
+              "name": "碰碰撞圆舞曲",
+              "requiredPotentialRank": 4,
+              "blackboard": {
+                "damage_scale": 0.17,
+                "pen_per_stack": 1.1,
+                "damage_duration": 0.5,
+                "interval": 0.1,
+                "range_radius": 1.5,
+                "morphs_t_2[penetrate].max_stack_cnt": 18
+              }
+            }
+          ],
+          "traitEnhance": [
+            {
+              "blackboard": {
+                "atk_scale": 1.15
+              }
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "attributeBlackboard": {
+            "max_hp": 180,
+            "atk": 60
+          },
+          "talentEnhance": [
+            {
+              "name": "碰碰撞圆舞曲",
+              "requiredPotentialRank": 0,
+              "blackboard": {
+                "damage_scale": 0.15,
+                "pen_per_stack": 1,
+                "damage_duration": 0.5,
+                "interval": 0.1,
+                "range_radius": 1.5,
+                "morphs_t_2[penetrate].max_stack_cnt": 15
+              }
+            },
+            {
+              "name": "碰碰撞圆舞曲",
+              "requiredPotentialRank": 4,
+              "blackboard": {
+                "damage_scale": 0.19,
+                "pen_per_stack": 1.2,
+                "damage_duration": 0.5,
+                "interval": 0.1,
+                "range_radius": 1.5,
+                "morphs_t_2[penetrate].max_stack_cnt": 18
+              }
+            }
+          ],
+          "traitEnhance": [
+            {
+              "blackboard": {
+                "atk_scale": 1.15
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

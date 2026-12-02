@@ -383,5 +383,10 @@
     "subProfessionId": "dispatcher",
     "subProfessionName": "调度者",
     "subProfessionCatagory": 77
+  },
+  "mechanizedrifleman": {
+    "subProfessionId": "mechanizedrifleman",
+    "subProfessionName": "阵地射手",
+    "subProfessionCatagory": 78
   }
 }

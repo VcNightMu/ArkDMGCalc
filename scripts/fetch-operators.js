@@ -252,6 +252,9 @@ const OPERATORS = {
     'char_4213_skybx',   // 天空盒 5★
     'char_4218_aigis',   // 埃癸斯 5★
     ],  // 裂空炮手
+    mechanizedrifleman: [
+    'char_4240_roland',  // 罗兰 5★（2026-12 版本新增）
+    ],  // 阵地射手
   },
   CASTER: { // 术师
     corecaster: [ // 中坚术师
@@ -299,6 +302,7 @@ const OPERATORS = {
     soulcaster: [ // 塑灵术师
       'char_450_necras',                                                         // 死芒 6★
       'char_4164_tecno',                                                         // 特克诺 5★
+      'char_4152_morphs',                                                        // 莫菲丝 6★（2026-12 版本新增）
     ],
   },
   MEDIC: { // 医疗
@@ -311,7 +315,7 @@ const OPERATORS = {
     ringhealer: ['char_128_plosis', 'char_179_cgbird', 'char_181_flower', 'char_275_breeze', 'char_4163_rosesa'], // 群愈师/瑰盐
     healer: ['char_385_finlpp', 'char_348_ceylon', 'char_436_whispr', 'char_4173_nowell', 'char_4042_lumen'],                     // 疗养师
     wandermedic: ['char_4041_chnut', 'char_473_mberry', 'char_449_glider', 'char_4114_harold', 'char_1016_agoat2'],                // 行医
-    incantationmedic: ['char_1024_hbisc2', 'char_494_vendla', 'char_1020_reed2', 'char_4056_titi', 'char_1037_amiya3'], // 咒愈师（阿米娅医疗形态走 patch 表）
+    incantationmedic: ['char_1024_hbisc2', 'char_494_vendla', 'char_1020_reed2', 'char_4056_titi', 'char_1037_amiya3', 'char_4241_renatu'], // 咒愈师（阿米娅医疗形态走 patch 表）；初旬 5★（2026-12 新增）
     chainhealer: ['char_4179_monstr', 'char_4071_peper', 'char_4139_papyrs', 'char_4224_turdus'], // 链愈师（Mon3tr干员本体/明椒/莎草/乌啾）
     watchman: ['char_4222_taraxa', 'char_1052_kalts2'],  // 守望者
   },

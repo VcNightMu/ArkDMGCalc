@@ -4597,5 +4597,32 @@
     "subProfessionId": "dispatcher",
     "ownerOperatorId": null,
     "ownerName": null
+  },
+  {
+    "id": "char_4241_renatu",
+    "name": "初旬",
+    "rarity": "TIER_5",
+    "profession": "MEDIC",
+    "subProfessionId": "incantationmedic",
+    "ownerOperatorId": null,
+    "ownerName": null
+  },
+  {
+    "id": "char_4152_morphs",
+    "name": "莫菲丝",
+    "rarity": "TIER_6",
+    "profession": "CASTER",
+    "subProfessionId": "soulcaster",
+    "ownerOperatorId": null,
+    "ownerName": null
+  },
+  {
+    "id": "char_4240_roland",
+    "name": "罗兰",
+    "rarity": "TIER_5",
+    "profession": "SNIPER",
+    "subProfessionId": "mechanizedrifleman",
+    "ownerOperatorId": null,
+    "ownerName": null
   }
 ]

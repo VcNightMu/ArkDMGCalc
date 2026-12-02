@@ -135317,5 +135317,582 @@
     "nm": null
    }
   }
+ },
+ "char_4241_renatu": {
+  "name": "初旬",
+  "skills": [
+   "无接触救助",
+   "标志重捕法"
+  ],
+  "entries": {
+   "s0": {
+    "type": "heal",
+    "dt": "arts",
+    "atk": 590,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 0,
+    "cDps": null,
+    "nDps": 184.375,
+    "sHps": null,
+    "nHps": 92.188,
+    "tHeal": null,
+    "dmg": null,
+    "nm": null
+   },
+   "s1": {
+    "type": "heal",
+    "dt": "arts",
+    "atk": 1239,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 619.5,
+    "cDps": 218.177,
+    "nDps": 184.375,
+    "sHps": 0,
+    "nHps": 92.188,
+    "tHeal": 309.75,
+    "dmg": null,
+    "nm": null
+   },
+   "s2": {
+    "type": "heal",
+    "dt": "arts",
+    "atk": 1032.5,
+    "int": 1.6,
+    "sDps": 309.75,
+    "sTot": 7743.75,
+    "cDps": null,
+    "nDps": 184.375,
+    "sHps": 161.328,
+    "nHps": 92.188,
+    "tHeal": 3871.875,
+    "dmg": null,
+    "nm": null
+   },
+   "mXL1s0": {
+    "type": "heal",
+    "dt": "arts",
+    "atk": 610,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 0,
+    "cDps": null,
+    "nDps": 190.625,
+    "sHps": null,
+    "nHps": 114.375,
+    "tHeal": null,
+    "dmg": null,
+    "nm": null
+   },
+   "mXL1s1": {
+    "type": "heal",
+    "dt": "arts",
+    "atk": 1281,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 640.5,
+    "cDps": 225.573,
+    "nDps": 190.625,
+    "sHps": 0,
+    "nHps": 114.375,
+    "tHeal": 384.3,
+    "dmg": null,
+    "nm": null
+   },
+   "mXL1s2": {
+    "type": "heal",
+    "dt": "arts",
+    "atk": 1067.5,
+    "int": 1.6,
+    "sDps": 320.25,
+    "sTot": 8006.25,
+    "cDps": null,
+    "nDps": 190.625,
+    "sHps": 200.156,
+    "nHps": 114.375,
+    "tHeal": 4803.75,
+    "dmg": null,
+    "nm": null
+   },
+   "mXL2s0": {
+    "type": "heal",
+    "dt": "arts",
+    "atk": 619,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 0,
+    "cDps": null,
+    "nDps": 193.438,
+    "sHps": null,
+    "nHps": 116.062,
+    "tHeal": null,
+    "dmg": null,
+    "nm": null
+   },
+   "mXL2s1": {
+    "type": "heal",
+    "dt": "arts",
+    "atk": 1299.9,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 649.95,
+    "cDps": 228.901,
+    "nDps": 193.438,
+    "sHps": 0,
+    "nHps": 116.062,
+    "tHeal": 389.97,
+    "dmg": null,
+    "nm": null
+   },
+   "mXL2s2": {
+    "type": "heal",
+    "dt": "arts",
+    "atk": 1083.25,
+    "int": 1.6,
+    "sDps": 324.975,
+    "sTot": 8124.375,
+    "cDps": null,
+    "nDps": 193.438,
+    "sHps": 203.109,
+    "nHps": 116.062,
+    "tHeal": 4874.625,
+    "dmg": null,
+    "nm": null
+   },
+   "mXL3s0": {
+    "type": "heal",
+    "dt": "arts",
+    "atk": 630,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 0,
+    "cDps": null,
+    "nDps": 196.875,
+    "sHps": null,
+    "nHps": 118.125,
+    "tHeal": null,
+    "dmg": null,
+    "nm": null
+   },
+   "mXL3s1": {
+    "type": "heal",
+    "dt": "arts",
+    "atk": 1323,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 661.5,
+    "cDps": 232.969,
+    "nDps": 196.875,
+    "sHps": 0,
+    "nHps": 118.125,
+    "tHeal": 396.9,
+    "dmg": null,
+    "nm": null
+   },
+   "mXL3s2": {
+    "type": "heal",
+    "dt": "arts",
+    "atk": 1102.5,
+    "int": 1.6,
+    "sDps": 330.75,
+    "sTot": 8268.75,
+    "cDps": null,
+    "nDps": 196.875,
+    "sHps": 206.719,
+    "nHps": 118.125,
+    "tHeal": 4961.25,
+    "dmg": null,
+    "nm": null
+   }
+  }
+ },
+ "char_4152_morphs": {
+  "name": "莫菲丝",
+  "skills": [
+   "群星高高挂",
+   "闹钟静悄悄",
+   "美梦无尽时"
+  ],
+  "entries": {
+   "s0": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 735,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 0,
+    "cDps": null,
+    "nDps": 229.688,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": null,
+    "nm": null
+   },
+   "s1": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 735,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 367.5,
+    "cDps": 233.864,
+    "nDps": 229.688,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 0,
+      "st": 367.5,
+      "cd": 233.864
+     }
+    },
+    "nm": null
+   },
+   "s2": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 2087.4,
+    "int": 0.947,
+    "sDps": 1100.116,
+    "sTot": 40704.3,
+    "cDps": null,
+    "nDps": 229.688,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 1100.116,
+      "st": 40704.3,
+      "cd": null
+     }
+    },
+    "nm": null
+   },
+   "s3": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 1727.25,
+    "int": 1.6,
+    "sDps": 523.409,
+    "sTot": 17272.5,
+    "cDps": null,
+    "nDps": 229.688,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 523.409,
+      "st": 17272.5,
+      "cd": null
+     }
+    },
+    "nm": null
+   },
+   "mXL1s0": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 775,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 0,
+    "cDps": null,
+    "nDps": 242.188,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": null,
+    "nm": null
+   },
+   "mXL1s1": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 775,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 387.5,
+    "cDps": 246.591,
+    "nDps": 242.188,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 0,
+      "st": 387.5,
+      "cd": 246.591
+     }
+    },
+    "nm": null
+   },
+   "mXL1s2": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 2201,
+    "int": 0.947,
+    "sDps": 1159.986,
+    "sTot": 42919.5,
+    "cDps": null,
+    "nDps": 242.188,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 1159.986,
+      "st": 42919.5,
+      "cd": null
+     }
+    },
+    "nm": null
+   },
+   "mXL1s3": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 1821.25,
+    "int": 1.6,
+    "sDps": 551.894,
+    "sTot": 18212.5,
+    "cDps": null,
+    "nDps": 242.188,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 551.894,
+      "st": 18212.5,
+      "cd": null
+     }
+    },
+    "nm": null
+   },
+   "mXL2s0": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 785,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 0,
+    "cDps": null,
+    "nDps": 245.313,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": null,
+    "nm": null
+   },
+   "mXL2s1": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 785,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 392.5,
+    "cDps": 249.773,
+    "nDps": 245.313,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 0,
+      "st": 392.5,
+      "cd": 249.773
+     }
+    },
+    "nm": null
+   },
+   "mXL2s2": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 2229.4,
+    "int": 0.947,
+    "sDps": 1174.954,
+    "sTot": 43473.3,
+    "cDps": null,
+    "nDps": 245.313,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 1174.954,
+      "st": 43473.3,
+      "cd": null
+     }
+    },
+    "nm": null
+   },
+   "mXL2s3": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 1844.75,
+    "int": 1.6,
+    "sDps": 559.015,
+    "sTot": 18447.5,
+    "cDps": null,
+    "nDps": 245.313,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 559.015,
+      "st": 18447.5,
+      "cd": null
+     }
+    },
+    "nm": null
+   },
+   "mXL3s0": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 795,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 0,
+    "cDps": null,
+    "nDps": 248.438,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": null,
+    "nm": null
+   },
+   "mXL3s1": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 795,
+    "int": 1.6,
+    "sDps": 0,
+    "sTot": 397.5,
+    "cDps": 252.955,
+    "nDps": 248.438,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 0,
+      "st": 397.5,
+      "cd": 252.955
+     }
+    },
+    "nm": null
+   },
+   "mXL3s2": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 2257.8,
+    "int": 0.947,
+    "sDps": 1189.922,
+    "sTot": 44027.1,
+    "cDps": null,
+    "nDps": 248.438,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 1189.922,
+      "st": 44027.1,
+      "cd": null
+     }
+    },
+    "nm": null
+   },
+   "mXL3s3": {
+    "type": "damage",
+    "dt": "arts",
+    "atk": 1868.25,
+    "int": 1.6,
+    "sDps": 566.136,
+    "sTot": 18682.5,
+    "cDps": null,
+    "nDps": 248.438,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "arts": {
+      "sd": 566.136,
+      "st": 18682.5,
+      "cd": null
+     }
+    },
+    "nm": null
+   }
+  }
+ },
+ "char_4240_roland": {
+  "name": "罗兰",
+  "skills": [
+   "循心之所向",
+   "行无涯之路"
+  ],
+  "entries": {
+   "s0": {
+    "type": "damage",
+    "dt": "physical",
+    "atk": 859,
+    "int": 1.3,
+    "sDps": 0,
+    "sTot": 0,
+    "cDps": null,
+    "nDps": 199.231,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": null,
+    "nm": null
+   },
+   "s1": {
+    "type": "damage",
+    "dt": "physical",
+    "atk": 1718,
+    "int": 1.3,
+    "sDps": 807.444,
+    "sTot": 14534,
+    "cDps": null,
+    "nDps": 199.231,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "physical": {
+      "sd": 807.444,
+      "st": 14534,
+      "cd": null
+     }
+    },
+    "nm": null
+   },
+   "s2": {
+    "type": "damage",
+    "dt": "physical",
+    "atk": 1503.25,
+    "int": 1,
+    "sDps": 903.25,
+    "sTot": 27097.5,
+    "cDps": null,
+    "nDps": 199.231,
+    "sHps": null,
+    "nHps": null,
+    "tHeal": null,
+    "dmg": {
+     "physical": {
+      "sd": 903.25,
+      "st": 27097.5,
+      "cd": null
+     }
+    },
+    "nm": null
+   }
+  }
  }
 }
